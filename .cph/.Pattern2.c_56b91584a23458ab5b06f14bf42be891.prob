@@ -1,0 +1,1 @@
+{"name":"Local: Pattern2","url":"e:\\Phitron\\Phitron - Batch - 9\\week -2 6.5 practice day 1\\Pattern2.c","tests":[{"id":1776524696048,"input":"5","output":"5 4 3 2 1\n4 3 2 1\n3 2 1\n2 1\n1\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Phitron\\Phitron - Batch - 9\\week -2 6.5 practice day 1\\Pattern2.c","group":"local","local":true}
