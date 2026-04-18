@@ -1,24 +1,24 @@
-    #include <stdio.h>
-    int main()
+#include <stdio.h>
+int main()
+{
+
+    int t;
+    scanf("%d", &t);
+
+    if (t > 0)
     {
-
-        int t;
-        scanf("%d", &t);
-
-        if (t > 0)
+        for (int i = 1; i <= t; i++)
         {
-            for (int i = 1; i <= t; i++)
-            {
-                int n;
-                scanf("%d ", &n);
+            int n;
+            scanf("%d", &n);
 
-                int result = 1;
-                for (int f = 1; f <= n; f++)
-                {
-                    result = result * f;
-                }
-                printf("%d\n", result);
+            long long int result = 1;
+            for (int f = 1; f <= n; f++)
+            {
+                result = result * f;
             }
+            printf("%lld\n", result);
         }
-        return 0;
     }
+    return 0;
+}
